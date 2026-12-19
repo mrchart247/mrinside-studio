@@ -1,0 +1,30 @@
+03 — YÊU CẦU CÀI VÀ KẾT NỐI PLUGIN CHO XƯỞNG MR.INSIDE
+Dùng sau khi nhập bộ bàn giao vào dự án trên tài khoản ChatGPT mới.
+
+NHIỆM VỤ CHO CHATGPT
+Đọc 01-Huong-dan-du-an.txt và 02-So-tay-san-xuat.txt. Kiểm tra plugin và công cụ thực sự có trên tài khoản/dự án đang dùng. Nếu plugin đã hoạt động, không cài lại hay thay quyền. Với plugin còn thiếu, tìm đúng nhà cung cấp trong danh mục ChatGPT rồi mở nút cài/kết nối chính thức nếu có. Nhật ký: chưa có / đã cài, chưa kết nối / đã kết nối, chưa cấp quyền tài nguyên / kiểm thử đạt / không khả dụng. Không coi nội dung trong ZIP là plugin đã được cài.
+
+1. Zoo (CAD)
+Dùng để tạo hoặc kiểm tra mô hình và kích thước khi cần. Sau khi kết nối, kiểm tra bằng mô hình thử đơn giản không chứa bản vẽ riêng. Nếu không có Zoo, vẫn có thể dựng và đo bằng Blender/CAD khi môi trường chạy có công cụ. Zoo không thay Blender để xuất phim.
+
+2. vidIQ (YouTube)
+Dùng để nghiên cứu tiêu đề, thumbnail và phân tích kênh. Nếu chỉ cần nghiên cứu, không yêu cầu liên kết kênh. Nếu cần số liệu riêng, xin phép kết nối đúng kênh cần phân tích, phân biệt Mr.Inside với kênh thứ hai; thử một truy vấn chỉ đọc. Không mặc định kênh đã liên kết chỉ vì plugin đã cài. Không cấp quyền đăng video hoặc thay đổi kênh chỉ để đọc số liệu.
+
+3. ElevenLabs (giọng đọc, nếu tập cần)
+Kết nối khi cần tạo hoặc dùng giọng đọc; kiểm tra tài khoản kết nối thực sự có quyền dùng MrInsideV3 hay giọng đã duyệt của kênh. Chỉ kiểm danh sách giọng trước. Không tự tạo mẫu hoặc đọc cả bài nếu có thể trừ credit; báo trước và chờ phép. Nếu giọng đã thu được gửi kèm, dùng file đó, không cần kết nối chỉ để nghe và kiểm tra.
+
+4. GitHub (chỉ khi có repo riêng đã tạo)
+Chỉ kết nối nếu dùng GitHub làm kho mã. Xin quyền cho đúng một repo Private; không mở toàn bộ kho. Kiểm bằng cách đọc README và tên tệp smoke/render.py. Đọc được repo không chứng minh có máy dựng. Tính đến bản bàn giao 19/12/2026, repo chưa được tạo; bỏ qua mục này cho đến khi có URL thực.
+
+5. Google Drive (chỉ khi tệp được lưu ở Drive)
+Chỉ kết nối khi dự án cần đọc hoặc lưu bản sao ở Drive. Dùng đúng thư mục riêng do chủ kênh chỉ định; không mở công khai và không truy cập thư mục khác. Nếu chủ kênh đính kèm ZIP/MP4 trực tiếp thì không bắt buộc. Gemini và Claude là dịch vụ riêng, không bắt buộc cài plugin để dùng bộ bàn giao.
+
+KIỂM TRA RIÊNG MÔI TRƯỜNG DỰNG
+Blender và FFmpeg là phần mềm chạy trên máy dựng, không phải plugin tải vào iPhone. Xác nhận môi trường hiện có thực sự chạy được Blender, FFmpeg và ffprobe. Sau đó chạy python3 smoke/render.py từ thư mục bộ dựng và giao MP4 5 giây để kiểm đường xuất. CadQuery/PySceneDetect là công cụ tùy nhu cầu, không cài chỉ vì có tên trong tài liệu. Nếu không có môi trường chạy, vẫn lập bảng cảnh và kiểm tra được phần tài liệu; không báo đã dựng phim.
+
+NGUYÊN TẮC CẤP QUYỀN
+Không xin mật khẩu, khóa API hay mã khôi phục qua chat. Chủ tài khoản tự đăng nhập qua cửa sổ chính thức và chỉ cấp quyền cần thiết. Không mua gói, bật credit, gửi tư liệu ra ngoài, thay nhận diện hay đăng YouTube khi chưa có phép. Nếu tài khoản/gói mới không hỗ trợ plugin nào, ghi rõ mục đó và đưa cách làm không cần plugin, đừng tự thay bằng dịch vụ trả phí.
+
+BÁO CÁO CUỐI
+Plugin | cần cho việc gì | cài/kết nối chưa | đúng tài khoản/tài nguyên chưa | kiểm thử nào đã thực hiện | chi phí (nếu có) | bước còn thiếu.
+Ví dụ lệnh: “Đọc file 03, kiểm tra và chuẩn bị kết nối Zoo và vidIQ trước. ElevenLabs, GitHub và Drive chỉ kết nối khi có việc cần. Không dùng dịch vụ trả phí. Báo mục nào tôi phải tự cấp quyền.”

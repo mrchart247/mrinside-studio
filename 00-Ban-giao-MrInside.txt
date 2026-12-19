@@ -1,0 +1,56 @@
+BÀN GIAO CÔNG VIỆC — MR.INSIDE VÀ XƯỞNG VIDEO CƠ KHÍ 3D
+Chốt trạng thái ngày 19/12/2026 (giờ Việt Nam). Đây là bản lưu để phục hồi trên thiết bị hoặc tài khoản khác, không phải xác nhận rằng các tập đã đăng.
+
+1. BẮT ĐẦU LẠI TRÊN MÁY KHÁC
+• Nếu còn dùng được tài khoản ChatGPT hiện tại: đăng nhập cùng tài khoản trên máy khác, mở lại dự án và kiểm tra quyền vào Library. Không cần đúng điện thoại cũ. Các tệp chỉ nằm trên điện thoại không có trong gói này.
+• Nếu dùng tài khoản khác: tải và giải nén gói bàn giao từ nơi anh đã sao lưu. Tạo dự án mới. Dán “bo-san-xuat/01-Huong-dan-du-an.txt” vào hướng dẫn dự án rồi tải tài liệu này và “bo-san-xuat/02-So-tay-san-xuat.txt” lên. Với chính kênh Mr.Inside, ưu tiên dùng hai tệp Master Rules / Project Instructions gốc trong “bo-san-xuat/goc/”; hướng dẫn 01 được viết cho kênh thứ hai.
+• Tải tệp của đúng tập đang làm rồi giao việc. Có thể dán: “Đọc bàn giao và Master Rules. Tóm tắt phần đã duyệt, phần chờ kiểm và phiên bản gốc. Chỉ tiếp tục việc còn dở của tập tôi chọn. Không tự đăng, đổi bản gốc hay phát sinh chi phí.”
+• Không mặc định tài khoản mới có trí nhớ, quyền vào tệp Library, tài khoản kết nối, giọng ElevenLabs hoặc lịch tự động của tài khoản cũ. Kết nối lại từng dịch vụ cần thiết bằng tài khoản sở hữu; không lưu mật khẩu, token hay mã khôi phục trong gói này.
+
+2. CÔNG THỨC VIDEO ĐÃ CHỐT
+• Mr.Inside: giải thích đồ vật/cơ cấu thật bằng tiếng Anh Mỹ và hoạt hình 3D. Kênh thứ hai cũng dùng tiếng Anh và giữ nguyên kiểu video, nhưng nhận diện, kho tập và lịch đăng riêng; chưa tạo kênh hay tài khoản ChatGPT thứ hai trong lần bàn giao này.
+• Mở bằng khoảnh khắc có thể nhìn thấy, đặt câu hỏi rồi đi vào cơ cấu. Dùng tháo rời, mặt cắt, macro và chuyển động thật để chứng minh nguyên lý; không lấy hiệu ứng zoom/pan ảnh tĩnh làm hoạt hình. Tư liệu AI là hình tham khảo, không thay cho bản vẽ kỹ thuật.
+• Kiểm đúng mẫu, cấu tạo, tiếp xúc, chuyển động và quyền sử dụng. Studio tối, ánh sáng làm rõ vật liệu; nhạc nền thấp dưới giọng. Giọng thương hiệu hiện có là MrInsideV3; xác nhận giọng đúng bản nếu sửa một tập, không tự thay.
+• Luồng: chọn chủ đề → xác minh → lời đọc/bảng cảnh → thử 5–10 giây cảnh khó → dựng và xuất → kiểm MP4 → giao. Chỉ đề xuất đăng khi đủ kiểm tra, đạt từ 95/100 và không còn lỗi loại trừ theo quy tắc 49J. Chỉ sửa đoạn lỗi và kiểm lại hai điểm nối; đặt phiên bản mới và giữ nguyên bản nguồn.
+• ChatGPT giữ bản duyệt, quy tắc và QC; Gemini thử ảnh/chuyển động ngắn khi có quyền; Claude hỗ trợ biên tập lời tiếng Anh. Không để ba nơi giữ ba phiên bản “mới nhất”. Người dùng nhận thành phẩm MP4; các tệp trung gian để trong hồ sơ tập trừ khi cần bàn giao.
+
+3. ĐANG LÀM ĐẾN ĐÂU
+001 — Ball Bearing: có bản Inside-001-Wade-Clean.mp4, dài 4:30. Nếu chưa đăng, kiểm đoạn khoảng 4:25: teaser cũ dùng hình bút bấm, không khớp tập 002 về bút máy. Chưa xác nhận tình trạng đăng; xem YouTube Studio trước khi sửa hoặc đăng lại.
+002 — Fountain Pen: Cinema V5 (4:11) đã giao để xem; đã chỉnh chỗ vấp cuối trong lần sửa Cinema, chưa có xác nhận duyệt đăng. NibFix (4:06) là bản khác, giữ phong cách bản gốc và chỉ sửa đầu ngòi. Không dùng bản dựng lại đã bị chê; nếu sửa tiếp chỉ sửa các cảnh đầu ngòi thật sự lỗi.
+003 — Wireless Earbuds: Long V2 (4:13) còn việc nghe lại 3:34–3:36. So bản xuất với giọng gốc MrInsideV3; chỉ sửa nếu xác định được lỗi và kiểm lại cả hai điểm nối. Cinema V5 không phải phiên bản của tập 003. Đã có Short V2; không ghi đè nó khi thử mascot. Lịch kiểm ở tài khoản hiện tại khoảng 12:00 ngày 24/12 theo giờ Việt Nam; không coi đó là đã sửa hay là lịch được chuyển.
+003 — Gemini / Mini Inside: có thư mục thử riêng, đã xác nhận hai ảnh chuẩn bị; lần cuối còn chờ xác nhận gửi ảnh lên Gemini, chưa có MP4 mới. Yêu cầu kỹ thuật: tai nghe không dây xanh đen viền cam; vệt lam thoát đúng khe ở mép nút silicone và thành ống tai, không ra lỗ giữa. Robot chỉ nhìn rồi nghiêng nhẹ; máy quay đứng yên, không sửa tập dài và không đăng. Thư mục thử riêng: https://drive.google.com/drive/folders/1RNbWrJ9h5R3t-1v1fl1Cx6ufgxwAc_nJ
+004 — DSLR: có ảnh bung linh kiện trong gói. Đã chốt phương án 2: ảnh chiếc xe đạp lao qua vũng nước → tua ngược tới lúc ngón tay bấm chụp → cắt vào bên trong DSLR. “Bức ảnh này bắt đầu từ đâu? Hãy quay lại một cú bấm.” Việc tiếp theo: chốt tài liệu cơ cấu và bảng cảnh; chưa có MP4.
+Mini Inside — mascot robot kỹ sư mũ cam, mắt sáng. Khi đưa vào Short chỉ dùng ngắn, không che cơ cấu; không tự thêm vào bản dài. Bản pet chỉ lấy đầu, bỏ chữ, có biểu cảm còn chờ tạo (đã hẹn thử khoảng 11:40 ngày 24/12 ở tài khoản hiện tại); pet Work toàn thân cũ không phải bạn đồng hành 3D có AI tương tác.
+GitHub — đã chọn dùng chung mrchart247 và để Private, nhưng lần này chưa tạo repo hoặc tải tệp lên vì chưa hoàn tất đăng nhập. Mã nguồn hiện nằm trong gói bàn giao; không có URL repo để khôi phục. Bộ dựng Blender + FFmpeg đã xuất MP4 thử 5 giây; không tự dựng phim mới chỉ từ một câu lệnh.
+
+4. SAO LƯU NGAY ĐỂ KHÔNG PHỤ THUỘC ĐIỆN THOẠI
+• Lưu ZIP vào Drive/iCloud riêng rồi lưu thêm một bản trên máy tính hoặc ổ ngoài. Thử mở tệp từ thiết bị thứ hai. Đừng để bản duy nhất trong Downloads của iPhone hoặc một đoạn chat.
+• ZIP đã có hướng dẫn, quy tắc gốc, 16 skill, mã thử, ảnh tập 004, ảnh mascot, tài liệu duyệt 003 và mẫu MP4 5 giây. MP4 dài và giọng thu riêng không nằm trong ZIP; tải các tệp cần giữ bên dưới và lưu chung với bản bàn giao.
+• Link Library thường chỉ mở được khi đăng nhập tài khoản sở hữu. Tải bản thực, đừng chỉ lưu link. Không chia sẻ các bản chưa đăng công khai.
+
+TỆP LỚN CẦN SAO LƯU RIÊNG
+001 • bản sạch đã kiểm tra
+https://chatgpt.com/library?file_id=libfile_fde3_f-b20de2e4ff24819195a7ee9ff9ea70a3_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+002 • Cinema V5
+https://chatgpt.com/library?file_id=libfile_fde3_f-c2aee63d61208191b55934a658d4a7d3_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+002 • NibFix giữ phong cách bản gốc
+https://chatgpt.com/library?file_id=libfile_fde3_f-4dc70cf5fe7481918da3c0866c88aec3_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+003 • Long V2 có đoạn cần nghe lại
+https://chatgpt.com/library?file_id=libfile_fde3_f-65f6cc27d9e881918fa4ff944aaa1f47_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+003 • Short V2
+https://chatgpt.com/library?file_id=libfile_fde3_f-8d18551771788191af3fb0904001fed1_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+003 • giọng MrInsideV3 gốc
+https://chatgpt.com/library?file_id=libfile_fde3_f-7bcadb0769f881919bb3f17328cbea80_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+003 • gói duyệt V2
+https://chatgpt.com/library?file_id=libfile_fde3_f-f661d6dd84348191a909bdbb794d45d4_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+Xưởng mẫu cũ, không phải nguồn các tập Cinema
+https://chatgpt.com/library?file_id=libfile_fde3_f-7a90a4dca6148191ac73128ca1fad850_654b665ff8a0819199848e25afb381f1&account_id=personal
+
+CẤU TRÚC GỢI Ý: MrInside-Backup / 00-BanGiao / 01-001-VongBi / 02-002-ButMay / 03-003-TaiNghe / 04-004-DSLR / 05-MiniInside. Mỗi tập giữ bản nguồn, bản duyệt và ghi chú lỗi. Không đánh dấu “đã đăng” nếu chưa xem trong YouTube Studio.
